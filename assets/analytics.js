@@ -1,6 +1,8 @@
 (function () {
-  var POSTHOG_KEY = 'phc_nmEz6NJydXYnBgZMQxhVFbDpEAy3ZYeAzgeB9qbmQpef';
+  var POSTHOG_KEY = '__POSTHOG_API_KEY__';
   var POSTHOG_HOST = 'https://eu.i.posthog.com';
+
+  if (!POSTHOG_KEY || POSTHOG_KEY.indexOf('__POSTHOG') === 0) return;
 
   !function (t, e) {
     var o, n, p, r;
