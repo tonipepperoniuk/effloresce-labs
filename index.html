@@ -36,6 +36,7 @@
         </a>
         <nav class="nav-links" aria-label="Main navigation">
           <a class="nav-link" href="listi/">Listi</a>
+          <a class="nav-link" href="freezi/">Freezi</a>
           <a class="nav-link" href="#philosophy">Philosophy</a>
           <a class="nav-link" href="#pipeline">In The Lab</a>
           <a class="nav-link" href="#contact">Contact</a>
@@ -52,7 +53,7 @@
         <div>
           <div class="status-badge">
             <span class="pulse-dot"></span>
-            <span>Listi v1.0.13 is now Live on App Store & Google Play</span>
+            <span>Listi &amp; Freezi now Live &bull; Stacki in Closed Testing</span>
           </div>
           
           <h1 class="hero-title">
@@ -61,7 +62,7 @@
           </h1>
           
           <p class="hero-lead">
-            We engineer lightweight, offline-first Android & iOS utility apps designed to eliminate friction in supermarket shopping, freezer management, daily engineering briefings, and focused note capture.
+            We engineer lightweight, offline-first Android & iOS utility apps designed to eliminate friction in supermarket shopping, freezer management, multi-edition daily briefings, and focused note capture.
           </p>
           
           <div class="cta-row">
@@ -95,93 +96,203 @@
           </div>
         </div>
 
-        <!-- Interactive Showcase Card -->
+        <!-- Rotating App Carousel -->
         <div class="showcase-container">
-          <div class="floating-badge badge-top-right">
-            <span aria-hidden="true">⚡</span>
-            <span>60 FPS Native iOS & Android</span>
-          </div>
+          <div class="app-carousel" id="heroAppCarousel" role="region" aria-roledescription="carousel" aria-label="Effloresce Labs apps showcase">
+            <div class="app-carousel-viewport">
+              <!-- Slide 1: Listi -->
+              <article class="app-carousel-card is-active" data-slide="0" aria-hidden="false">
+                <div class="app-carousel-top">
+                  <div class="product-identity">
+                    <div class="app-icon-wrap" style="width: 44px; height: 44px; background: linear-gradient(135deg, #0284c7, #38bdf8); box-shadow: 0 4px 14px rgba(2, 132, 199, 0.4);">
+                      <img src="assets/listi-icon.png" alt="Listi App Icon" class="app-icon" width="44" height="44" loading="eager" decoding="async" />
+                    </div>
+                    <div>
+                      <h3 class="pipeline-title" style="margin-bottom: 0.1rem;">Listi</h3>
+                      <span class="font-mono" style="font-size: 0.74rem; color: var(--emerald-light);">iOS &amp; Android</span>
+                    </div>
+                  </div>
+                  <span class="stage-pill stage-live">
+                    <span class="stage-live-dot"></span>
+                    Live
+                  </span>
+                </div>
+                <p class="app-carousel-desc">
+                  Supermarket-aware shopping list &amp; in-store aisle navigator built to eliminate backtracking.
+                </p>
+                <ul class="app-carousel-list">
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Aisle-sorted routing across 6 regional packs</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Live Shop Mode, voice dictation &amp; home widgets</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>100% offline SQLite with zero sign-up</span>
+                  </li>
+                </ul>
+                <div class="app-carousel-actions">
+                  <a class="btn-app-store" href="https://apps.apple.com/app/id6828776625" target="_blank" rel="noopener noreferrer">
+                    <span>App Store</span>
+                  </a>
+                  <a class="btn-play-store" href="https://play.google.com/store/apps/details?id=com.efflorescelabs.listi" target="_blank" rel="noopener noreferrer">
+                    <span>Google Play</span>
+                  </a>
+                  <a class="btn btn-secondary" href="listi/" style="padding: 0.55rem 0.95rem; font-size: 0.84rem;">
+                    <span>Explore →</span>
+                  </a>
+                </div>
+              </article>
 
-          <div class="showcase-card">
-            <!-- Simulated Mobile Status Bar -->
-            <div class="device-header">
-              <span class="font-mono">09:41</span>
-              <div style="display: flex; gap: 6px; align-items: center;">
-                <span>5G</span>
-                <span>100%</span>
-              </div>
+              <!-- Slide 2: Freezi -->
+              <article class="app-carousel-card" data-slide="1" aria-hidden="true">
+                <div class="app-carousel-top">
+                  <div class="product-identity">
+                    <div class="app-icon-wrap" style="width: 44px; height: 44px; background: linear-gradient(135deg, #0ea5e9, #38bdf8); box-shadow: 0 4px 14px rgba(14, 165, 233, 0.4);">
+                      <img src="assets/freezi-icon.png" alt="Freezi App Icon" class="app-icon" width="44" height="44" loading="lazy" decoding="async" />
+                    </div>
+                    <div>
+                      <h3 class="pipeline-title" style="margin-bottom: 0.1rem;">Freezi</h3>
+                      <span class="font-mono" style="font-size: 0.74rem; color: var(--emerald-light);">Android Live &bull; iOS Pending</span>
+                    </div>
+                  </div>
+                  <span class="stage-pill stage-live">
+                    <span class="stage-live-dot"></span>
+                    Play Live
+                  </span>
+                </div>
+                <p class="app-carousel-desc">
+                  Zero-waste freezer inventory &amp; batch cooking companion so you always know what is frozen and when to thaw it.
+                </p>
+                <ul class="app-carousel-list">
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Visual freezer map with drawers, shelves &amp; chest presets</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>On-device CameraX &amp; ML Kit expiry scanner</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>1-tap Defrosting badges, OLED Black &amp; JSON backup</span>
+                  </li>
+                </ul>
+                <div class="app-carousel-actions">
+                  <a class="btn-play-store" href="https://play.google.com/store/apps/details?id=com.efflorescelabs.freezi" target="_blank" rel="noopener noreferrer">
+                    <span>Google Play</span>
+                  </a>
+                  <span class="btn-store-pending" style="padding: 0.55rem 0.9rem; font-size: 0.82rem;">App Store Pending</span>
+                  <a class="btn btn-secondary" href="freezi/" style="padding: 0.55rem 0.95rem; font-size: 0.84rem;">
+                    <span>Explore →</span>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Slide 3: Stacki -->
+              <article class="app-carousel-card" data-slide="2" aria-hidden="true">
+                <div class="app-carousel-top">
+                  <div class="product-identity">
+                    <div class="app-icon-wrap" style="width: 44px; height: 44px; background: #ffffff; box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);">
+                      <img src="assets/stacki-icon.png" alt="Stacki App Icon" class="app-icon" width="44" height="44" loading="lazy" decoding="async" />
+                    </div>
+                    <div>
+                      <h3 class="pipeline-title" style="margin-bottom: 0.1rem;">Stacki</h3>
+                      <span class="font-mono" style="font-size: 0.74rem; color: var(--amber-light);">iOS &amp; Android</span>
+                    </div>
+                  </div>
+                  <span class="stage-pill stage-beta">
+                    <span class="stage-beta-dot"></span>
+                    Closed Testing
+                  </span>
+                </div>
+                <p class="app-carousel-desc">
+                  Multi-edition daily stories &amp; editorial briefings across 5 editions in a Carbon OLED reading experience.
+                </p>
+                <ul class="app-carousel-list">
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Tech, AI, Good News, Kitchen &amp; Pop (50+ sources)</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Parallelogram Story Tray &amp; swipe-up reader deck</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>The Signal on-device assistant &amp; Saved archive</span>
+                  </li>
+                </ul>
+                <div class="app-carousel-actions">
+                  <a class="btn-beta" href="mailto:efflorescelabs@gmail.com?subject=Stacki%20Closed%20Testing%20Access">
+                    <span>Join Closed Testing</span>
+                  </a>
+                  <a class="btn btn-secondary" href="#pipeline" style="padding: 0.55rem 0.95rem; font-size: 0.84rem;">
+                    <span>View Screens →</span>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Slide 4: Notesi -->
+              <article class="app-carousel-card" data-slide="3" aria-hidden="true">
+                <div class="app-carousel-top">
+                  <div class="product-identity">
+                    <div class="app-icon-wrap" style="width: 44px; height: 44px; background: linear-gradient(135deg, #3b82f6, #1d4ed8); box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);">
+                      <div class="app-icon-svg" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" ry="2"></rect><line x1="7" y1="10" x2="17" y2="10"></line><line x1="7" y1="14" x2="13" y2="14"></line></svg>
+                      </div>
+                    </div>
+                    <div>
+                      <h3 class="pipeline-title" style="margin-bottom: 0.1rem;">Notesi</h3>
+                      <span class="font-mono" style="font-size: 0.74rem; color: var(--purple-light);">iOS &amp; Android</span>
+                    </div>
+                  </div>
+                  <span class="stage-pill stage-pipeline">In Pipeline</span>
+                </div>
+                <p class="app-carousel-desc">
+                  Anti-graveyard personal notes built around The Deck — turning messy spoken thoughts into actionable index cards.
+                </p>
+                <ul class="app-carousel-list">
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>4-way thumb gestures: Rip, Snooze, Pin or Expand</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Ramble &amp; Deal voice dictation into atomic cards</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Lock Screen &amp; Dynamic Island ambient pinning</span>
+                  </li>
+                </ul>
+                <div class="app-carousel-actions">
+                  <a class="btn btn-secondary" href="#pipeline" style="padding: 0.55rem 0.95rem; font-size: 0.84rem;">
+                    <span>Explore Pipeline →</span>
+                  </a>
+                </div>
+              </article>
             </div>
 
-            <!-- App Spotlight Bar -->
-            <div class="device-app-bar">
-              <div class="app-icon-wrap">
-                <img src="assets/listi-icon.png" alt="Listi App Icon" class="app-icon" width="44" height="44" loading="eager" decoding="async" />
+            <div class="app-carousel-controls">
+              <div class="app-carousel-dots" role="tablist" aria-label="Select app card">
+                <button type="button" class="app-carousel-dot is-active" data-target="0" role="tab" aria-selected="true">Listi</button>
+                <button type="button" class="app-carousel-dot" data-target="1" role="tab" aria-selected="false">Freezi</button>
+                <button type="button" class="app-carousel-dot" data-target="2" role="tab" aria-selected="false">Stacki</button>
+                <button type="button" class="app-carousel-dot" data-target="3" role="tab" aria-selected="false">Notesi</button>
               </div>
-              <div class="app-meta">
-                <h3>Listi • Supermarket Navigator</h3>
-                <p>Live on App Store & Google Play • v1.0.13</p>
-              </div>
-            </div>
-
-            <!-- Routine Micro-Widgets -->
-            <div class="mockup-widgets">
-              <div class="widget-item">
-                <div class="widget-left">
-                  <div class="widget-icon emerald">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-                  </div>
-                  <div class="widget-info">
-                    <h4>Listi • Store Aisle Route</h4>
-                    <span>Aisle 3 (Dairy) → Aisle 5 (Pantry) • 5/7 Done</span>
-                  </div>
-                </div>
-                <span class="widget-status status-active">Live v1.0.13</span>
-              </div>
-
-              <div class="widget-item">
-                <div class="widget-left">
-                  <div class="widget-icon">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line></svg>
-                  </div>
-                  <div class="widget-info">
-                    <h4>Freezi • Batch Cooked Lasagna</h4>
-                    <span>Drawer 2 (500g) • 86d remaining</span>
-                  </div>
-                </div>
-                <span class="widget-status status-due">Beta Testing</span>
-              </div>
-
-              <div class="widget-item">
-                <div class="widget-left">
-                  <div class="widget-icon purple">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
-                  </div>
-                  <div class="widget-info">
-                    <h4>Stacki • Daily Tech Briefing</h4>
-                    <span>K8s & Cloud • 5 Role Lenses • 3 min</span>
-                  </div>
-                </div>
-                <span class="widget-status status-sync">In Pipeline</span>
-              </div>
-
-              <div class="widget-item">
-                <div class="widget-left">
-                  <div class="widget-icon sky">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" ry="2"></rect><line x1="7" y1="10" x2="17" y2="10"></line><line x1="7" y1="14" x2="13" y2="14"></line></svg>
-                  </div>
-                  <div class="widget-info">
-                    <h4>Notesi • The Deck</h4>
-                    <span>4 Active Cards • Pinned to Lock Screen</span>
-                  </div>
-                </div>
-                <span class="widget-status status-sky">In Pipeline</span>
+              <div class="app-carousel-arrows">
+                <button type="button" class="app-carousel-arrow" id="carouselPrev" aria-label="Previous app">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button type="button" class="app-carousel-arrow" id="carouselNext" aria-label="Next app">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
               </div>
             </div>
-          </div>
-
-          <div class="floating-badge badge-bottom-left">
-            <span aria-hidden="true">🔒</span>
-            <span>100% On-Device & Private</span>
           </div>
         </div>
       </div>
@@ -194,7 +305,7 @@
           <span class="section-eyebrow">Engineering Philosophy</span>
           <h2 class="section-title">Designed with surgical focus.</h2>
           <p class="section-desc">
-            From supermarket aisle routing and zero-waste freezer tracking to 3-minute tech briefings and anti-graveyard notes, we build utilities without unnecessary bloat.
+            From supermarket aisle routing and zero-waste freezer tracking to multi-edition daily briefings and anti-graveyard notes, we build utilities without unnecessary bloat.
           </p>
         </div>
 
@@ -205,7 +316,7 @@
             </div>
             <h3>Surgical Single-Purpose</h3>
             <p>
-              Listi owns frictionless store shopping, Freezi handles zero-waste freezer prep, Stacki distills daily engineering updates, and Notesi keeps active thoughts out of the note graveyard.
+              Listi owns frictionless store shopping, Freezi handles zero-waste freezer prep, Stacki distills multi-edition stories &amp; tech briefings, and Notesi keeps active thoughts out of the note graveyard.
             </p>
           </article>
 
@@ -239,7 +350,7 @@
           <span class="section-eyebrow">Product Releases &amp; Pipeline</span>
           <h2 class="section-title">Our Apps.</h2>
           <p class="section-desc">
-            Explore our live releases, active beta tests, and upcoming apps in the pipeline.
+            Explore our live releases, closed testing builds, and upcoming apps in the pipeline.
           </p>
         </div>
 
@@ -254,7 +365,7 @@
                   </div>
                   <div>
                     <h3 class="pipeline-title" style="margin-bottom: 0.15rem;">Listi</h3>
-                    <span class="font-mono" style="font-size: 0.74rem; color: var(--emerald-light);">v1.0.13 (iOS &amp; Android)</span>
+                    <span class="font-mono" style="font-size: 0.74rem; color: var(--emerald-light);">iOS &amp; Android</span>
                   </div>
                 </div>
                 <span class="stage-pill stage-live">
@@ -310,7 +421,7 @@
           </div>
 
           <!-- Freezi Card -->
-          <div class="pipeline-card pipeline-card-beta">
+          <div class="pipeline-card pipeline-card-highlight">
             <div>
               <div class="pipeline-header">
                 <div class="product-identity">
@@ -319,12 +430,12 @@
                   </div>
                   <div>
                     <h3 class="pipeline-title" style="margin-bottom: 0.15rem;">Freezi</h3>
-                    <span class="font-mono" style="font-size: 0.74rem; color: var(--amber-light);">v1.1.0 (Android Closed Beta)</span>
+                    <span class="font-mono" style="font-size: 0.74rem; color: var(--emerald-light);">Android Live &bull; iOS Pending</span>
                   </div>
                 </div>
-                <span class="stage-pill stage-beta">
-                  <span class="stage-beta-dot"></span>
-                  Beta Testing
+                <span class="stage-pill stage-live">
+                  <span class="stage-live-dot"></span>
+                  Live on Google Play &bull; App Store Pending
                 </span>
               </div>
               <p class="pipeline-desc">
@@ -350,9 +461,18 @@
               </ul>
 
               <div class="pipeline-actions" style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
-                <a class="btn-beta" href="mailto:efflorescelabs@gmail.com?subject=Freezi%20Beta%20Testing%20Access">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                  <span>Join Beta Testing</span>
+                <a class="btn-play-store" href="https://play.google.com/store/apps/details?id=com.efflorescelabs.freezi" target="_blank" rel="noopener noreferrer">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M3.609 1.814L13.793 12 3.61 22.186a2.37 2.37 0 0 1-.61-.955V2.77c.14-.367.35-.694.61-.956zm11.24 11.242l2.316 2.315-11.83 6.76 9.514-9.075zm2.983-1.706c.642.368 1.05 1.05 1.05 1.804s-.408 1.436-1.05 1.804l-2.023 1.156-2.525-2.525 2.525-2.525 2.023 1.156zM5.335 3.185l11.83 6.76-2.316 2.316L5.335 3.185z"/>
+                  </svg>
+                  <span>Google Play</span>
+                </a>
+                <span class="btn-store-pending" aria-label="App Store Pending">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 0.92-2.85-.9.04-2 .6-2.65 1.35-.58.66-1.09 1.73-.95 2.76 1 .08 2.06-.51 2.68-1.26z"/></svg>
+                  <span>App Store Pending</span>
+                </span>
+                <a class="btn btn-secondary" href="freezi/" style="padding: 0.65rem 1.15rem; font-size: 0.88rem;">
+                  <span>Explore Freezi →</span>
                 </a>
               </div>
             </div>
@@ -366,48 +486,58 @@
           </div>
 
           <!-- Stacki Card -->
-          <div class="pipeline-card">
+          <div class="pipeline-card pipeline-card-beta">
             <div>
               <div class="pipeline-header">
                 <div class="product-identity">
-                  <div class="app-icon-wrap" style="width: 44px; height: 44px; background: linear-gradient(135deg, #f59e0b, #38bdf8); box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);">
+                  <div class="app-icon-wrap" style="width: 44px; height: 44px; background: #ffffff; box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);">
                     <img src="assets/stacki-icon.png" alt="Stacki App Icon" class="app-icon" width="44" height="44" loading="lazy" decoding="async" />
                   </div>
                   <div>
                     <h3 class="pipeline-title" style="margin-bottom: 0.15rem;">Stacki</h3>
-                    <span class="font-mono" style="font-size: 0.74rem; color: var(--purple-light);">iOS &amp; Android • Upcoming</span>
+                    <span class="font-mono" style="font-size: 0.74rem; color: var(--amber-light);">iOS &amp; Android &bull; Closed Testing</span>
                   </div>
                 </div>
-                <span class="stage-pill stage-pipeline">In The Pipeline</span>
+                <span class="stage-pill stage-beta">
+                  <span class="stage-beta-dot"></span>
+                  Closed Testing
+                </span>
               </div>
               <p class="pipeline-desc">
-                Master your tech stack in 3 minutes a day — daily multi-lens engineering briefings and bite-sized audio summaries built for developers.
+                Multi-edition daily stories and editorial briefings across Tech &amp; Systems, AI &amp; Future, Good News, Kitchen &amp; Table, and Pop &amp; Entertainment — engineered in Carbon OLED.
               </p>
               <ul class="pipeline-features">
                 <li class="pipeline-feature-item">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>3-minute daily "Stories" briefing cards across AWS, K8s, AI &amp; Cloud tracks</span>
+                  <span>5 Launch Editions (Tech, AI, Good News, Kitchen &amp; Pop) powered by 50+ curated sources &amp; Beat Packs</span>
                 </li>
                 <li class="pipeline-feature-item">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>5 instant role lenses: Backend, SRE/DevOps, AI/Data, Security &amp; FinOps</span>
+                  <span>Parallelogram Story Tray with pulsating story rings, Ken Burns backdrops &amp; swipe-up reader</span>
                 </li>
                 <li class="pipeline-feature-item">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Daily AI-synthesized developer pod-briefings with docked audio player</span>
+                  <span>Compact Edition Superpower strips, Daily Verdict pulse &amp; FSRS spaced-repetition deck</span>
                 </li>
                 <li class="pipeline-feature-item">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Offline reading list, FSRS spaced-repetition engine &amp; edge-cached speed</span>
+                  <span>The Signal on-device briefing assistant, offline Saved archive &amp; Edge CDN speed</span>
                 </li>
               </ul>
+
+              <div class="pipeline-actions" style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+                <a class="btn-beta" href="mailto:efflorescelabs@gmail.com?subject=Stacki%20Closed%20Testing%20Access">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                  <span>Join Closed Testing</span>
+                </a>
+              </div>
             </div>
             <div class="tech-tags">
               <span class="tech-tag">Kotlin Multiplatform</span>
               <span class="tech-tag">Compose Multiplatform</span>
-              <span class="tech-tag">FSRS Engine</span>
+              <span class="tech-tag">Carbon OLED</span>
               <span class="tech-tag">Cloudflare R2</span>
-              <span class="tech-tag">Edge Audio</span>
+              <span class="tech-tag">On-Device AI</span>
             </div>
           </div>
 
@@ -459,6 +589,122 @@
             </div>
           </div>
         </div>
+
+        <!-- Stacki Screens Preview -->
+        <div class="stacki-screens-panel" aria-label="Stacki app screens preview">
+          <div class="stacki-screens-header">
+            <div class="stacki-screens-title">
+              <div class="app-icon-wrap" style="width: 40px; height: 40px; background: #ffffff;">
+                <img src="assets/stacki-icon.png" alt="Stacki" class="app-icon" width="40" height="40" loading="lazy" decoding="async" />
+              </div>
+              <div>
+                <h3>Inside Stacki &bull; Carbon OLED Screens</h3>
+                <p>Multi-edition story tray, full-bleed briefing deck, and on-device Q&amp;A in Closed Testing.</p>
+              </div>
+            </div>
+            <span class="stage-pill stage-beta">
+              <span class="stage-beta-dot"></span>
+              Android &amp; iOS Closed Testing
+            </span>
+          </div>
+
+          <div class="stacki-screens-grid">
+            <!-- Screen 1: Today Wire & Story Tray -->
+            <div class="stacki-screen-card">
+              <div class="stacki-screen-top">
+                <span class="stacki-screen-label">Today Wire</span>
+                <span class="font-mono">5 Editions</span>
+              </div>
+              <div class="stacki-editions-row">
+                <span class="stacki-ed-pill active">Tech</span>
+                <span class="stacki-ed-pill">AI</span>
+                <span class="stacki-ed-pill">Good News</span>
+                <span class="stacki-ed-pill">Kitchen</span>
+                <span class="stacki-ed-pill">Pop</span>
+              </div>
+              <div class="stacki-tray-row">
+                <span class="stacki-slash-opener">//</span>
+                <div class="stacki-para-card"><span>Top 5</span></div>
+                <div class="stacki-para-card amber"><span>OpenAI</span></div>
+                <div class="stacki-para-card sky"><span>K8s</span></div>
+              </div>
+              <div class="stacki-feed-item">
+                <div class="stacki-feed-meta">
+                  <span>Frontier AI &amp; Labs</span>
+                  <span>2m ago</span>
+                </div>
+                <h4>On-device SLMs hit sub-200ms cold start on mobile</h4>
+                <div class="stacki-superpower-strip">
+                  <span class="stacki-sp-pill">⚡ 3m Brief</span>
+                  <span class="stacki-sp-pill neutral">50+ Sources</span>
+                </div>
+              </div>
+              <div class="stacki-bottom-nav">
+                <span class="active">Today</span>
+                <span>Saved</span>
+                <span>Settings</span>
+              </div>
+            </div>
+
+            <!-- Screen 2: Immersive Story Deck -->
+            <div class="stacki-screen-card">
+              <div class="stacki-screen-top">
+                <span class="stacki-screen-label">Story Deck</span>
+                <span class="font-mono">1 / 5</span>
+              </div>
+              <div class="stacki-deck-hero">
+                <div>
+                  <div class="stacki-feed-meta" style="margin-bottom: 0.45rem;">
+                    <span style="color: #38bdf8; font-weight: 600;">Anthropic &bull; AI &amp; Future</span>
+                    <span>Ken Burns HD</span>
+                  </div>
+                  <h4 style="font-size: 0.92rem; line-height: 1.3; color: #f8fafc; margin: 0 0 0.6rem;">
+                    Multi-edition briefings distill 50+ feeds into 3-minute rituals
+                  </h4>
+                  <ul class="stacki-deck-bullets">
+                    <li>&bull; 8 Beat Packs synced every 30 min</li>
+                    <li>&bull; Grounded synthesis with canonical links</li>
+                    <li>&bull; FSRS memory cards &amp; streak tracking</li>
+                  </ul>
+                </div>
+                <div class="stacki-swipe-cue">↑ Swipe up for full article</div>
+              </div>
+              <div class="stacki-bottom-nav">
+                <span class="active">Today</span>
+                <span>Saved</span>
+                <span>Settings</span>
+              </div>
+            </div>
+
+            <!-- Screen 3: The Signal & Saved Archive -->
+            <div class="stacki-screen-card">
+              <div class="stacki-screen-top">
+                <span class="stacki-screen-label">The Signal &amp; Saved</span>
+                <span class="font-mono">Offline Ready</span>
+              </div>
+              <div class="stacki-signal-box">
+                <div class="stacki-feed-meta">
+                  <span style="color: #f59e0b; font-weight: 600;">Ask Stacki &bull; On-Device</span>
+                  <span>Zero Telemetry</span>
+                </div>
+                <div class="stacki-signal-chip">“What shifted in Cloud &amp; Infra today?”</div>
+                <div class="stacki-signal-chip">“Summarize top AI &amp; Security takeaways”</div>
+              </div>
+              <div class="stacki-feed-item">
+                <div class="stacki-feed-meta">
+                  <span>Saved Archive</span>
+                  <span>Offline SQLite</span>
+                </div>
+                <h4>Cloudflare R2 Edge Briefing &bull; Cached</h4>
+              </div>
+              <div class="stacki-bottom-nav">
+                <span>Today</span>
+                <span class="active">Saved</span>
+                <span>Settings</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -468,7 +714,7 @@
         <div class="contact-card">
           <h2 class="contact-title">Let's build something useful.</h2>
           <p class="contact-subtitle">
-            Interested in collaborating, joining the Freezi beta, or early access to our upcoming apps? Reach out directly.
+            Interested in collaborating, joining Stacki closed testing, or early access to our upcoming apps? Reach out directly.
           </p>
           <div class="contact-actions">
             <button id="copyEmailBtn" class="copy-btn" type="button" aria-label="Copy studio email address">
@@ -507,6 +753,7 @@
       <div class="footer-links">
         <a class="footer-link" href="#top">Back to top ↑</a>
         <a class="footer-link" href="listi/">Listi</a>
+        <a class="footer-link" href="freezi/">Freezi</a>
         <a class="footer-link" href="listi/support">Support</a>
         <a class="footer-link" href="privacy.html">Privacy Policy</a>
         <a class="footer-link" href="https://github.com/tonipepperoniuk/effloresce-labs" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -551,6 +798,70 @@
           window.location.href = 'mailto:' + email;
         }
       });
+    }
+    // Hero App Carousel (auto-rotating with pause on hover/focus)
+    const carousel = document.getElementById('heroAppCarousel');
+    if (carousel) {
+      const slides = Array.from(carousel.querySelectorAll('.app-carousel-card'));
+      const dots = Array.from(carousel.querySelectorAll('.app-carousel-dot'));
+      const prevBtn = document.getElementById('carouselPrev');
+      const nextBtn = document.getElementById('carouselNext');
+      let currentIndex = 0;
+      let autoTimer = null;
+
+      function goToSlide(index) {
+        currentIndex = (index + slides.length) % slides.length;
+        slides.forEach((slide, i) => {
+          const active = i === currentIndex;
+          slide.classList.toggle('is-active', active);
+          slide.setAttribute('aria-hidden', active ? 'false' : 'true');
+        });
+        dots.forEach((dot, i) => {
+          const active = i === currentIndex;
+          dot.classList.toggle('is-active', active);
+          dot.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+      }
+
+      function startAutoRotate() {
+        stopAutoRotate();
+        autoTimer = setInterval(() => goToSlide(currentIndex + 1), 4500);
+      }
+
+      function stopAutoRotate() {
+        if (autoTimer) {
+          clearInterval(autoTimer);
+          autoTimer = null;
+        }
+      }
+
+      dots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+          goToSlide(Number(dot.dataset.target));
+          startAutoRotate();
+        });
+      });
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+          goToSlide(currentIndex - 1);
+          startAutoRotate();
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          goToSlide(currentIndex + 1);
+          startAutoRotate();
+        });
+      }
+
+      carousel.addEventListener('mouseenter', stopAutoRotate);
+      carousel.addEventListener('mouseleave', startAutoRotate);
+      carousel.addEventListener('focusin', stopAutoRotate);
+      carousel.addEventListener('focusout', startAutoRotate);
+
+      startAutoRotate();
     }
   </script>
 </body>
