@@ -160,7 +160,7 @@ a {
   top: 1rem;
   z-index: 50;
   padding: 0 1rem;
-  margin-bottom: 3rem;
+  margin-bottom: 1rem;
 }
 
 .nav-wrap {
@@ -252,7 +252,7 @@ a {
 
 /* Hero Section */
 .hero {
-  padding: 3.5rem 0 4.5rem;
+  padding: 1.5rem 0 4.5rem;
 }
 
 .hero-grid {
