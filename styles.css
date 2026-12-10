@@ -1491,6 +1491,26 @@ a {
   color: #e2e8f0;
 }
 
+.store-badge.is-compact {
+  height: 44px;
+  padding: 0 0.85rem;
+  gap: 0.5rem;
+  border-radius: 9px;
+}
+
+.store-badge.is-compact svg {
+  width: 20px;
+  height: 20px;
+}
+
+.store-badge.is-compact .store-badge-sub {
+  font-size: 0.56rem;
+}
+
+.store-badge.is-compact .store-badge-title {
+  font-size: 0.9rem;
+}
+
 .studio-cta-badge {
   width: 64px;
   height: 64px;
