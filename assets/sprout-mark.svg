@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Effloresce Labs Sprout Mark">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="budGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bgGrad)" />
+  <!-- Rounded 3D-style Cube -->
+  <path d="M32 30 L48 38 L32 46 L16 38 Z" fill="#ffffff" />
+  <path d="M16 38 L32 46 L32 56 L16 48 Z" fill="#e2e8f0" />
+  <path d="M32 46 L48 38 L48 48 L32 56 Z" fill="#cbd5e1" />
+  <!-- Stem & Leaves -->
+  <path d="M32 34 L32 23" stroke="#10b981" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M32 28 C25 28 20 23 20 17 C26 17 31 21 32 28 Z" fill="url(#leafGrad)" />
+  <path d="M32 28 C39 28 44 23 44 17 C38 17 33 21 32 28 Z" fill="url(#leafGrad)" />
+  <!-- Golden Bud -->
+  <path d="M32 10 C35.5 14 36 19 32 22 C28 19 28.5 14 32 10 Z" fill="url(#budGrad)" />
+</svg>
