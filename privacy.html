@@ -54,12 +54,12 @@
       <article class="privacy-card">
         <header class="privacy-header">
           <h1>Privacy Policy</h1>
-          <p class="privacy-meta">Effective Date: November 1, 2026 • Studio: Effloresce Labs</p>
+          <p class="privacy-meta">Effective Date: December 11, 2026 • Studio: Effloresce Labs</p>
         </header>
 
         <div class="privacy-callout">
           <p>
-            <strong>Summary:</strong> Effloresce Labs develops native mobile utilities for Android and iOS (including <strong>Listi</strong> and <strong>Freezi</strong>). We prioritize local, on-device data storage. Your personal shopping lists, freezer inventories, and scanned data stay strictly on your device.
+            <strong>Summary:</strong> Effloresce Labs develops native mobile utilities for Android and iOS (including <strong>Listi</strong> and <strong>Freezi</strong>). We prioritize local, on-device data storage. Your personal shopping lists, freezer inventories, and scanned data stay on your device unless you choose to export a backup or enable operating-system device backups.
           </p>
         </div>
 
@@ -98,13 +98,19 @@
             <li class="privacy-list-item">
               <span class="privacy-list-bullet"></span>
               <div class="privacy-list-text">
-                <strong>Local SQLite Databases (Room DB):</strong> All personal user entries—including grocery items, custom supermarket aisle layouts, freezer inventory records, batch cooking notes, and price history—are stored exclusively in local SQLite database files on your physical device. We do not operate remote databases to collect, store, or profile your personal data.
+                <strong>Local SQLite Databases (Room &amp; SQLDelight):</strong> All personal user entries—including grocery items, custom supermarket aisle layouts, freezer inventory records, compartment maps, batch cooking notes, and price history—are stored locally in SQLite database files on your physical device. We do not operate remote databases to collect, store, or profile your personal data.
               </div>
             </li>
             <li class="privacy-list-item">
               <span class="privacy-list-bullet"></span>
               <div class="privacy-list-text">
-                <strong>On-Device Machine Learning & Camera OCR:</strong> Optical character recognition (OCR) and text extraction features (such as scanning receipt prices in Listi or expiration dates in Freezi) run 100% locally via Google ML Kit on-device models. Camera video frames are analyzed in volatile memory and are never saved to disk or transmitted to external servers.
+                <strong>On-Device Machine Learning, OCR &amp; Barcode Scanning:</strong> Optical character recognition (OCR), text extraction, and barcode scanning features (such as scanning receipt prices in Listi or packaging labels, barcodes, and expiration dates in Freezi) run 100% locally via on-device vision models (including Google ML Kit). Camera video frames are analyzed in volatile memory and are never saved to disk or transmitted to external servers.
+              </div>
+            </li>
+            <li class="privacy-list-item">
+              <span class="privacy-list-bullet"></span>
+              <div class="privacy-list-text">
+                <strong>User-Controlled Backups &amp; Exports:</strong> Your inventory and list records only leave your device if you explicitly export or share a portable backup (such as Freezi's offline JSON backup) or if you have operating-system device backups enabled (such as Android Auto Backup / Google Play cloud backup or Apple iCloud device backup), which are governed by your Google or Apple account settings.
               </div>
             </li>
           </ul>
@@ -113,31 +119,37 @@
         <section id="permissions" class="privacy-section">
           <h2><span class="section-num">03</span> Device Permissions & Usage</h2>
           <p>
-            Our applications only request Android system permissions necessary to deliver explicit user-initiated features:
+            Our applications only request Android and iOS system permissions necessary to deliver explicit user-initiated features:
           </p>
           <ul class="privacy-list">
             <li class="privacy-list-item">
               <span class="privacy-list-bullet"></span>
               <div class="privacy-list-text">
-                <strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used exclusively when opening the scanner tool (e.g. Freezi's food packaging & expiry scanner). Live video feeds are analyzed on-device in real time and are never recorded, saved, or uploaded.
+                <strong>Camera (Android <code>CAMERA</code> / iOS Camera):</strong> Used exclusively when opening an in-app scanner tool (e.g. Freezi's food packaging, barcode &amp; expiry scanner or Listi's receipt scanner). Live video feeds are analyzed on-device in real time and are never recorded, saved, or uploaded.
               </div>
             </li>
             <li class="privacy-list-item">
               <span class="privacy-list-bullet"></span>
               <div class="privacy-list-text">
-                <strong>Notification Listener (<code>NotificationListenerService</code>):</strong> Used optionally in Listi to enable one-tap parsing of shopping items received in messaging apps. Text is evaluated locally in memory and immediately discarded.
+                <strong>Microphone &amp; Speech Recognition (Optional, Listi):</strong> Used strictly when you tap the voice dictation button in Listi to speak grocery items. Audio is converted to text using the system speech recognizer and is never stored or transmitted to our servers.
               </div>
             </li>
             <li class="privacy-list-item">
               <span class="privacy-list-bullet"></span>
               <div class="privacy-list-text">
-                <strong>Vibration & Wake Lock (<code>VIBRATE</code>, <code>WAKE_LOCK</code>):</strong> Used in in-store shopping modes to keep your screen illuminated while actively navigating supermarket aisles and provide tactile confirmation when checking off items.
+                <strong>Notification Listener (Optional, Android <code>NotificationListenerService</code>):</strong> Used optionally in Listi on Android to enable one-tap parsing of shopping items received in messaging apps. Text is evaluated locally in memory and immediately discarded.
               </div>
             </li>
             <li class="privacy-list-item">
               <span class="privacy-list-bullet"></span>
               <div class="privacy-list-text">
-                <strong>Post Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used solely to post local system reminders (such as freezer items nearing their recommended use-by date).
+                <strong>Haptics &amp; Screen Wake Lock (<code>VIBRATE</code>, <code>WAKE_LOCK</code>):</strong> Used for scan and checkoff tactile confirmation, and in in-store shopping modes to keep your screen illuminated while actively navigating supermarket aisles.
+              </div>
+            </li>
+            <li class="privacy-list-item">
+              <span class="privacy-list-bullet"></span>
+              <div class="privacy-list-text">
+                <strong>Local Notifications (Android <code>POST_NOTIFICATIONS</code> / iOS Notifications):</strong> Used solely to schedule and post local on-device system reminders (such as Freezi alerts for freezer items nearing their recommended use-by date).
               </div>
             </li>
           </ul>
@@ -155,7 +167,7 @@
             <li class="privacy-list-item">
               <span class="privacy-list-bullet"></span>
               <div class="privacy-list-text">
-                <strong>Advertising Identifiers:</strong> Google Advertising ID (AAID) on Android and Identifier for Advertisers (IDFA) on iOS to measure ad performance, attribute installs, and prevent repetitive ads. On iOS devices, ad tracking strictly adheres to Apple's App Tracking Transparency (ATT) framework.
+                <strong>Advertising Identifiers:</strong> Google Advertising ID (AAID) on Android, and Identifier for Advertisers (IDFA) on iOS solely where an application explicitly requests and receives authorization via Apple's App Tracking Transparency (ATT) prompt. Where ATT tracking is not requested (such as in Freezi on iOS, where cross-app tracking is disabled) or is declined, IDFA is not accessed and only non-tracking ad signals (including Apple SKAdNetwork attribution) are used.
               </div>
             </li>
             <li class="privacy-list-item">
@@ -175,7 +187,7 @@
             You can view, reset, or opt out of personalized ad targeting at any time in your device settings under <strong>Settings &gt; Google &gt; Ads</strong> on Android, or <strong>Settings &gt; Privacy &amp; Security &gt; Apple Advertising</strong> on iOS. For more information, consult the <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" style="color: var(--amber-light); text-decoration: underline;">Google Advertising Privacy Policy</a>.
           </p>
           <p>
-            <strong>Consent &amp; European Privacy Choices (UK &amp; EEA):</strong> For users residing in the United Kingdom, European Economic Area (EEA), and Switzerland, we utilize Google's certified Consent Management Platform (User Messaging Platform / IAB TCF v2.2) to request your explicit consent before personalized or non-personalized advertisements are served. You retain full control over your privacy choices and can update or revoke your consent at any time directly within the application by navigating to <strong>Settings &gt; Privacy &amp; Ad Choices</strong>.
+            <strong>Consent &amp; European Privacy Choices (UK &amp; EEA):</strong> For users residing in the United Kingdom, European Economic Area (EEA), and Switzerland, we utilize Google's certified Consent Management Platform (User Messaging Platform / IAB TCF v2.2) to request your explicit consent before personalized or non-personalized advertisements are served. You retain full control over your privacy choices and can update or revoke your consent at any time directly within the application via <strong>Settings &gt; Privacy &amp; Ad Choices</strong> (or <strong>Privacy &amp; Ad Consent</strong> / <strong>Manage Ad Consent</strong>).
           </p>
         </section>
 
@@ -194,7 +206,7 @@
             <li class="privacy-list-item">
               <span class="privacy-list-bullet"></span>
               <div class="privacy-list-text">
-                <strong>Google ML Kit (On-Device):</strong> Local machine learning libraries for text recognition. (<a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer" style="color: var(--amber-light); text-decoration: underline;">ML Kit Terms</a>)
+                <strong>Google ML Kit (On-Device):</strong> Local machine learning libraries for text recognition and barcode scanning. (<a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer" style="color: var(--amber-light); text-decoration: underline;">ML Kit Terms</a>)
               </div>
             </li>
             <li class="privacy-list-item">
@@ -206,7 +218,7 @@
             <li class="privacy-list-item">
               <span class="privacy-list-bullet"></span>
               <div class="privacy-list-text">
-                <strong>PostHog Product Analytics (EU Ingestion):</strong> In application variants where product analytics are enabled, we utilize PostHog to collect pseudonymous usage telemetry (such as screen views, feature interactions, and performance metrics). Telemetry is securely transmitted to PostHog's European cloud infrastructure (<code>https://eu.i.posthog.com</code>). We enforce a strict zero-PII policy: we never collect, log, or transmit personal names, email addresses, phone numbers, exact geographic coordinates, personal message bodies, or financial credentials. Telemetry is utilized solely to optimize app stability, diagnose crash exceptions, and prioritize future development. (<a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer" style="color: var(--amber-light); text-decoration: underline;">PostHog Privacy Policy</a>)
+                <strong>PostHog Product &amp; Web Analytics (EU Ingestion):</strong> Across our mobile applications and public website (<code>efflorescelabs.com</code>), we utilize PostHog to collect pseudonymous usage telemetry (such as screen or page views, store and contact link clicks, feature interactions, and performance metrics). On our website, PostHog runs in cookie-free, in-memory mode (<code>persistence: 'memory'</code>) without storing tracking cookies or persistent browser identifiers. All telemetry is securely transmitted over HTTPS to PostHog's European cloud infrastructure (<code>https://eu.i.posthog.com</code>). We enforce a strict zero-PII policy: we never collect, log, or transmit personal names, email addresses, phone numbers, exact geographic coordinates, personal shopping or freezer item text, message bodies, or financial credentials. Telemetry is utilized solely to optimize app stability, diagnose errors, and prioritize future development. (<a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer" style="color: var(--amber-light); text-decoration: underline;">PostHog Privacy Policy</a>)
               </div>
             </li>
           </ul>
@@ -231,7 +243,7 @@
             <li class="privacy-list-item">
               <span class="privacy-list-bullet"></span>
               <div class="privacy-list-text">
-                <strong>Immediate Data Deletion:</strong> You can permanently wipe all locally stored databases, custom layouts, and logs at any time via in-app settings, or by clearing app storage (Android: <em>Settings &gt; Apps &gt; [App Name] &gt; Storage &amp; Cache &gt; Clear Storage</em>).
+                <strong>Immediate Data Deletion:</strong> You can permanently wipe locally stored inventories, custom layouts, and logs at any time via in-app settings (such as <em>Clear All</em>), or by clearing application storage in your device settings (e.g. Android: <em>Settings &gt; Apps &gt; [App Name] &gt; Storage &amp; Cache &gt; Clear Storage</em>).
               </div>
             </li>
             <li class="privacy-list-item">
